@@ -1,0 +1,16 @@
+obj/
+bin/
+*.pdb
+*.user
+.vs/
+# Assets locales del usuario (no publicar; la copia del mod vive en About/)
+/preview.gif
+/preview.mp4
+/Preview.png
+*.mp4
+/.opencode/
+/documentacion/07_auditoria/
+/documentacion/06_reportes/
+/documentacion/04_plan/estado_proyecto.md
+/documentacion/04_plan/verify_L7.md
+/GitHubDesktopSetup-x64.exe

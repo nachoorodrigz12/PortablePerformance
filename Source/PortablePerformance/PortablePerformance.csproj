@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>PortablePerformance</AssemblyName>
+    <RootNamespace>PortablePerformance</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\1.7\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- Rutas portables: se pueden sobreescribir con -p:GameDir=... /
+         -p:HarmonyModDir=... o con las variables de entorno RIMWORLD_PATH /
+         HARMONY_PATH. Sin overrides se usan los defaults absolutos de abajo
+         (builds locales intactos). -->
+    <GameDir Condition="'$(GameDir)' == '' and '$(RIMWORLD_PATH)' != ''">$(RIMWORLD_PATH)</GameDir>
+    <GameDir Condition="'$(GameDir)' == ''">D:\Juegos\Steam\steamapps\common\RimWorld</GameDir>
+    <HarmonyModDir Condition="'$(HarmonyModDir)' == '' and '$(HARMONY_PATH)' != ''">$(HARMONY_PATH)</HarmonyModDir>
+    <HarmonyModDir Condition="'$(HarmonyModDir)' == ''">D:\Juegos\Steam\steamapps\workshop\content\294100\2009463077\1.7\Assemblies</HarmonyModDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(GameDir)\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>$(GameDir)\UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath>$(GameDir)\Waylith.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(HarmonyModDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- PurePatcher (fork Vortex.PurePatcher, opcional): solo anotaciones;
+         Private=false como Harmony, el DLL no viaja en el paquete y el mod
+         carga sin el fork (sin <modDependency>, solo <loadAfter>). -->
+    <Reference Include="PurePatcher.Annotations">
+      <HintPath>$(GameDir)\Mods\PurePatcher\1.7\Assemblies\PurePatcher.Annotations.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

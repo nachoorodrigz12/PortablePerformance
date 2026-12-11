@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Portable Performance</name>
+  <author>Local</author>
+  <packageId>Local.PortablePerformance</packageId>
+  <description>A small performance mod for RimWorld 1.7.
+
+The game repeats a lot of the same work every second — checking where to put things, scanning pawns for injuries, recalculating temperature and carried weight. This mod remembers the answers that haven't changed and reuses them, so the game does less busywork. The results are the same; only the repeated calculations go away.
+
+You should notice it most in storage and hauling, health checks, and busy developed colonies. Smaller gains in stats, work searches and drawing. How much depends on your colony and mod list — I haven't measured TPS figures, so I won't quote any.
+
+Requires Harmony and PurePatcher (Fixed Fork).
+
+It plays well with most mods, including YetAnotherOptimizer: where YaOpt already handles something, this mod steps aside. It is not meant to run alongside RimThreaded, the original Performance Fish, or other all-in-one optimizers that replace the same methods — pick one main optimizer. Removing it mid-save is safe; it stores nothing in your save.
+
+About Performance Fish: this includes the parts that port cleanly to 1.7. It is not a complete port — some of Fish relies on systems that no longer exist in the new engine.
+
+Includes work based on Performance Fish (MPL-2.0), FreePerformance and Kingfisher (MIT/MPL) — see licenses in the package.
+
+Designed by Gota. AI-assisted development: designed, programmed and reviewed with AI help, under human direction.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <downloadUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</downloadUrl>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Vortex.PurePatcher</packageId>
+      <displayName>PurePatcher (Fixed Fork)</displayName>
+      <downloadUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3854484771</downloadUrl>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3854484771</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Vortex.PurePatcher</li>
+  </loadAfter>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+</ModMetaData>

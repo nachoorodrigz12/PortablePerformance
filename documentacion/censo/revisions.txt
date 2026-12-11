@@ -1,0 +1,7 @@
+Performance-Fish	a99972001e02d553a738611726cd9577ff41f86e	MPL-2.0	max 1.5
+PerformanceOptimizer	cbea30c94a9076e0ceb8e2b2bebdf9f663e8bd57	MIT	max 1.6
+RimWorld-ModularPerformanceTweaks	e1f5e1b4778bb0e6ba02a5eb1543de21c61b2ac2	MIT	1.7 nativo
+YetAnotherOptimizer	8ba85c17567b27579b6785903a6e095c007f71dd	MIT	1.7 nativo
+Axen-s-Performance-Enhancements	89ff67ead9184cd1c909123bb4569d016a248f84	GPL-3.0	1.7 nativo
+MissileGirl	4d843c79ccecb6ea3cee1d51ef17a99ef98585f6	EPL-2.0	1.7 nativo
+SimplyMoreFPS	0a826c92359bb10fe10bb7c1a21d4f8baa4e6b6b	MIT	nativo DXGI

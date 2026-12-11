@@ -1,0 +1,1133 @@
+repo,relpath,lines,bytes,license,max_version,rule,copiable,subsystem,notes
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\AI\ReservationQueries.cs,88,4899,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\AxensPerformanceEnhancementsMod.cs,49,2291,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\AxensPerformanceEnhancementsSettings.cs,129,6505,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\Combat\CombatLine.cs,55,2493,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\EngineAccess.cs,14,601,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\Pathfinding\PathDag.cs,31,1173,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\Pathfinding\PathOutputMemory.cs,39,1523,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\Psychic\EntropyReuse.cs,57,2876,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\Regions\RoomGroups.cs,128,6037,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\Rendering\CameraRegistry.cs,40,2486,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\Simulation\SparseGas.cs,177,8162,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\StartupChecks.cs,35,1574,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+Axen-s-Performance-Enhancements,Source\AxensPerformanceEnhancements\World\WorldTickDispatch.cs,200,9068,GPL-3.0,1.7 nativo,solo lectura; nunca copiar,NO,AxensPerformanceEnhancements,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Alerts\Alert_StatsLearning.cs,127,3969,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Collections\CachedDict.cs,102,2896,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Collections\FlagsArray.cs,71,2082,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Collections\ResizableArray.cs,120,3226,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Components\WarmUpMapComponent.cs,306,9888,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Components\WorldInfoComponent.cs,66,2032,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\ContextFlag.cs,28,846,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Data\Finder.cs,59,1758,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Data\RocketDebugPrefs.cs,28,789,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Data\RocketPrefs.cs,77,2472,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Data\RocketStates.cs,31,900,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Core\GUIFont.cs,348,11903,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Core\GUIUtility.Text.cs,86,3169,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Core\GUIUtility.UIState.cs,109,3973,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Core\GUIUtility.cs,260,10830,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Core\Patches\Text_Patch.cs,198,7077,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Core\RectUtility.cs,59,2105,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Graphs\GraphPointCollection.cs,235,5875,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Graphs\Grapher.cs,247,7382,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Listings\IListing_Custom.cs,269,9385,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Listings\Listing_Collapsible.cs,199,7110,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Selectors\ISelector.cs,61,1714,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Selectors\ISelector_GenericSelection.cs,70,2603,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Selectors\Selector_AreaSelection.cs,39,1345,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Selectors\Selector_DefSelection.cs,33,1095,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Selectors\Selector_PawnSelection.cs,33,1364,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Selectors\Selector_TypeSelection.cs,72,2661,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Tabs\ITabContent.cs,55,1434,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Tabs\TabContent_Settings.cs,198,10507,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Tabs\TabContent_Stats.cs,78,3301,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Tabs\TabHolder.cs,258,9921,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Windows\Window_HiddenDebugMenu.cs,66,2197,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\GUI\Windows\Window_Main.cs,111,4194,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Gameplay\CorpsesTracker.cs,200,7310,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\IPatch.cs,39,1247,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\IPatchInfo.cs,214,8222,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\IPatchType.cs,16,403,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Info\RocketAssembliesInfo.cs,68,2452,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Info\RocketCompatibilityInfo.cs,23,719,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Info\RocketEnvironmentnfo.cs,96,3272,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\KeyBinder.cs,101,3374,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Logger.cs,119,4159,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Main.cs,472,17476,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\MainButton_Toggle.cs,54,2026,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Optimizations\BeautyUtility_Patch.cs,85,3396,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Optimizations\CompDeepDrill_Patch.cs,27,898,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Optimizations\GenTemperature_Patch.cs,49,1621,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Optimizations\ListerBuildingsRepairable_Patch.cs,25,753,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Optimizations\ListerHaulables_Patch.cs,164,7007,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Optimizations\Lord_Notify_PawnDamaged_Patch.cs,30,854,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Optimizations\RoomStatWorker_Patch.cs,44,1637,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Optimizations\StatPart_ApparelStatOffSet_Patch.cs,76,2713,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Optimizations\StatWorker_Patch.cs,253,10750,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Others\CompatibilityUtility.cs,15,384,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Others\FieldsUtility.cs,35,1416,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Others\FunctionsUtility.cs,149,6428,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Others\HashUtility.cs,20,627,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Others\LogUtility.cs,58,2505,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Others\PatchingUtility.cs,53,2500,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Others\SignatureUtility.cs,44,1431,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Others\StringUtility.cs,47,1687,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Others\Tools.cs,142,5105,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Others\TranspilerUtility.cs,93,3781,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Patches\DebugWindowsOpener_Patch.cs,84,3477,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Patches\EditWindow_Log_Patch.cs,53,2069,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Patches\Game_Patch.cs,44,1305,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Patches\MainMenuDrawer_Patch.cs,73,4195,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Patches\MapGenerator_Patch.cs,52,1940,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Patches\Map_Patch.cs,32,961,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Patches\Pawn_Notify_Patch.cs,107,4295,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Patches\Pawn_TimetableTracker_Patch.cs,36,1622,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Patches\PlayDataLoader_Patch.cs,20,637,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Resources\KeyedResources.cs,1122,56898,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\Resources\TexResources.cs,32,1333,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\RocketMod.Exceptions.cs,25,791,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\RocketMod.RocketSettings.cs,164,6624,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\RocketMod.cs,169,6342,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\RocketPatcher.cs,86,3086,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\RocketPluginsLoader.cs,120,5100,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\RocketShip.cs,276,11987,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\RocketStartupPatcher.cs,85,3174,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\StatSettings.cs,134,4018,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\StatSettingsUtility.cs,50,1828,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\XML\IgnoreMeDatabase.cs,95,3174,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\XML\IncompatibilityHelper.cs,53,1788,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\XML\Parts\IgnoreMe.cs,15,401,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Core\XML\XMLParser.cs,59,2192,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Cosmodrome\Properties\AssemblyInfo.cs,25,842,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Cosmodrome,Solo concepto
+MissileGirl,Source\Gagarin\Core\CachedDefHelper.cs,256,10157,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Context.cs,101,3494,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\DDSLoader.cs,235,10270,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Data\GagarinPrefs.cs,27,786,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\GUI\Tabs\TabContent_Gagarin.cs,142,4913,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\GagarinPatcher.cs,91,3096,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\GagarinSettings.cs,141,5790,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\GagrainTargets.cs,30,1424,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Info\GagarinEnvironmentInfo.cs,129,4156,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Others\AssetHashingUtility.cs,134,4897,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Others\LoadableXmlAssetUtility.cs,18,514,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Others\RunningModsSetUtility.cs,92,3151,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Patches\DirectXmlLoader_Patch.cs,39,1267,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Patches\LoadableXmlAsset_Patch.cs,82,3459,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Patches\LoadedModManager_Patch.cs,231,8841,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Patches\ModContentPack_Patch.cs,59,1762,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Patches\ModsConfig_Patch.cs,51,1614,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Profiling\LoadedModManager_Profiler.cs,140,4916,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Profiling\TKeySystem_Profiler.cs,39,1142,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Profiling\XmlInheritance_Patch.cs,40,1245,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\StartupHelper.cs,108,3784,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\TextureHelper.cs,18,491,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Troubleshooting\DuplicateHelper.cs,256,10018,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Gagarin\Core\Troubleshooting\DuplicateReport.cs,237,7747,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Gagarin,Solo concepto
+MissileGirl,Source\Proton\Core\AlertSettings.cs,195,5872,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Proton,Solo concepto
+MissileGirl,Source\Proton\Core\Compatibility\Analyzer_Patch.cs,51,1812,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Proton,Solo concepto
+MissileGirl,Source\Proton\Core\Context.cs,34,1093,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Proton,Solo concepto
+MissileGirl,Source\Proton\Core\GUI\Tabs\TabContent_Alerts.cs,272,14678,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Proton,Solo concepto
+MissileGirl,Source\Proton\Core\Others\AlertsUtility.cs,30,834,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Proton,Solo concepto
+MissileGirl,Source\Proton\Core\Patches\Alert_Patch.cs,45,1353,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Proton,Solo concepto
+MissileGirl,Source\Proton\Core\Patches\AlertsReadout_Patch.cs,292,12596,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Proton,Solo concepto
+MissileGirl,Source\Proton\Core\ProtonPatcher.cs,97,3284,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Proton,Solo concepto
+MissileGirl,Source\Proton\Core\ProtonSettings.cs,48,1492,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Proton,Solo concepto
+MissileGirl,Source\Proton\Core\ProtonSettingsUtility.cs,30,837,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Proton,Solo concepto
+MissileGirl,Source\Soyuz\Core\Context.cs,49,1401,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\GUI\Tabs\TabContent_WorldPawns.cs,192,9647,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\HediffHelper.cs,79,2392,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\HediffTracker.cs,45,1065,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\JobThrottleFilter.cs,19,427,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\JobThrottleMode.cs,19,433,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\Patches\WorldPawns_Patch.cs,183,7396,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\Profiling\Models\IPawnModel.cs,30,778,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\Profiling\Models\PawnHediffModel.cs,25,651,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\Profiling\Models\PawnNeedModel.cs,25,648,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\Profiling\Models\PawnPatherModel.cs,22,549,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\Profiling\Models\PawnPerformanceModel.cs,28,714,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\Profiling\PawnModelHelper.cs,29,888,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+MissileGirl,Source\Soyuz\Core\SoyuzPatcher.cs,91,3159,EPL-2.0,1.7 nativo,solo lectura; nunca copiar,NO,Soyuz,Solo concepto
+Performance-Fish,Source\PerformanceFish.Tests\ReflectionCaching.cs,520,13213,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,PerformanceFish.Tests,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\AccessToolsCaching.cs,48,1518,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\AllocationProfiling.cs,207,6970,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\AnalyzerFixes.cs,614,20207,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Cache\BitCellGrid.cs,43,1129,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Cache,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Cache\ByIndex.cs,213,5886,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Cache,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Cache\ByInt.cs,396,13179,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Cache,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Cache\ByMap.cs,93,2520,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Cache,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Cache\ByReference.cs,1167,39386,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Cache,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Cache\CellGrid.cs,46,1132,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Cache,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Cache\Database.cs,53,2044,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Cache,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Cache\Extensions.cs,11,384,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Cache,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Cache\ICacheable.cs,140,3098,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Cache,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Cache\Utility.cs,417,12183,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Cache,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\CellIndex.cs,29,1049,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\DebugActionFixes.cs,112,3769,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\DebugActions.cs,56,1432,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\DebugLog.cs,23,682,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\DeepResourceGridOptimization.cs,38,1382,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Defs\DefDatabasePatches.cs,58,2076,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Defs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Defs\DefPair.cs,42,1212,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Defs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Defs\DefThingPair.cs,18,636,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Defs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Defs\FishDefOf.cs,27,1053,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Defs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Defs\IncidentDefFixes.cs,66,2447,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Defs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Defs\RecipeDefCaching.cs,144,4577,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Defs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Defs\ThingDefPatches.cs,298,10277,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Defs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Defs\WorkGiverDefFixes.cs,58,2185,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Defs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\DesignationManagerCaching.cs,203,7191,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Events\MapEvents.cs,59,1979,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Events,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Events\StaticEvents.cs,19,611,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Events,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Events\ThingEvents.cs,183,5976,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Events,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Events\ThingGridEvents.cs,74,2799,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Events,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Experimental\UnalignedPointer.cs,258,7915,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Experimental,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Experimental\mono.cs,300,8996,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Experimental,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\FishSettings.cs,351,10272,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\FunctionPointers\IndexGetter.cs,102,4478,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,FunctionPointers,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\GasDef.cs,28,695,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\GasDefOf.cs,27,625,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\GasGridExtensions.cs,47,1784,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\GasGridOptimization.cs,1139,33112,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\GenLocalDateCaching.cs,103,3691,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\GenTypesPatches.cs,136,4371,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\GeneTrackerOptimization.cs,90,3085,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\GetCompCaching.cs,644,20154,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\GroupThingPair.cs,61,1937,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\GridsUtilityPatches.cs,62,2004,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\HaulDestinationManagerCache.cs,26,986,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\HaulDestinationManagerPatches.cs,112,3951,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\LwmCompCacheValue.cs,38,1452,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\RimfactoryExtensionCacheValue.cs,47,1935,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\SlotGroupExtensions.cs,149,4049,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\SlotGroupPrepatches.cs,44,1468,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\StorageDistrict.cs,134,3114,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\StorageExtensions.cs,60,2513,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\StorageSettingsPatches.cs,236,7176,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hauling\StoreUtilityPrepatches.cs,525,18497,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hauling,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hediffs\HealthTrackerOptimization.cs,37,967,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hediffs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hediffs\HediffComp_PsychicHarmonizer_Bugfix.cs,53,1845,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hediffs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hediffs\HediffSetCaching.cs,239,7716,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hediffs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hediffs\HediffWithCompsOptimization.cs,99,3041,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hediffs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hediffs\ImmunityHandlerCaching.cs,124,4488,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hediffs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Hediffs\Pawn_PsychicEntropyTrackerOptimization.cs,35,1286,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Hediffs,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\IdeoBuildingPresenceDemandOptimization.cs,72,2010,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\IdeoUtilityCaching.cs,72,2139,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\JobSystem\DisabledWorkTypesOptimization.cs,32,1279,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,JobSystem,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\JobSystem\GenClosestPatches.cs,29,1063,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,JobSystem,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\JobSystem\JobGiver_HaulOptimization.cs,53,1777,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,JobSystem,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\JobSystem\JobGiver_WorkPatches.cs,323,10743,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,JobSystem,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\JobSystem\Toils_BedOptimization.cs,61,1684,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,JobSystem,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\JobSystem\WorkGiver_DoBillOptimization.cs,620,20438,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,JobSystem,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\JobSystem\WorkGiver_HaulOptimization.cs,38,1317,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,JobSystem,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\JobSystem\WorkGiver_MergeOptimization.cs,40,1192,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,JobSystem,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ListerThingsExtensions.cs,26,1016,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Listers\Buildings.cs,337,12074,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Listers,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Listers\Haulables.cs,235,7857,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Listers,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Listers\Mergeables.cs,138,3851,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Listers,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Listers\ThingOwnerOptimization.cs,148,4922,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Listers,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Listers\Things.cs,576,18667,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Listers,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Log.cs,206,5384,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\LogPatches.cs,86,2685,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\MapPawnsPatches.cs,106,3216,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\MapPrepatches.cs,123,3937,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\MassUtilityCaching.cs,129,4224,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\MeditationUtilityCaching.cs,66,2111,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\MiscOptimizations.cs,347,12486,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ModCompatibility\ActiveMods.cs,191,6161,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,ModCompatibility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ModCompatibility\GraphicsSetter.cs,26,958,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,ModCompatibility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ModCompatibility\PackageIDs.cs,25,941,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,ModCompatibility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ModCompatibility\PerformanceOptimizer.cs,64,1879,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,ModCompatibility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ModCompatibility\RIMMSqol.cs,78,2269,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,ModCompatibility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ModCompatibility\Types.cs,37,1198,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,ModCompatibility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ModCompatibility\VanillaExpandedFixes.cs,48,1642,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,ModCompatibility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ModListerPatches.cs,63,2163,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ModsConfigPatches.cs,62,2168,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\OnAssembliesLoaded.cs,125,3139,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\OnModuleLoaded.cs,22,713,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\OnStartup.cs,36,1095,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ParallelNoAlloc.cs,316,7343,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Patching\ClassWithFishPatches.cs,33,872,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Patching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Patching\FirstPriorityFishPatch.cs,14,583,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Patching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Patching\FishPatch.cs,381,12222,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Patching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Patching\FishPatchHolder.cs,95,2645,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Patching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Patching\IHasDescription.cs,15,416,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Patching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Patching\IHasFishPatch.cs,17,505,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Patching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\PerformanceFishMod.cs,241,8571,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Planet\MothballOptimization.cs,106,4195,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Planet,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Planet\WorldObjectsOptimization.cs,248,8252,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Planet,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Planet\WorldPawnGCOptimization.cs,109,4661,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Planet,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Planet\WorldPawnsOptimization.cs,107,3677,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Planet,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\PrepatcherFields.cs,293,10439,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Prepatching\ClassWithFishPrepatches.cs,34,851,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Prepatching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Prepatching\FishClassPrepatch.cs,35,1168,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Prepatching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Prepatching\FishPrepatch.cs,355,13693,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Prepatching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Prepatching\FishPrepatchBase.cs,115,3508,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Prepatching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Prepatching\FishPrepatchExtensions.cs,73,2083,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Prepatching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Prepatching\FishPrepatchHolder.cs,72,2219,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Prepatching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Prepatching\FishStash.cs,135,4321,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Prepatching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Prepatching\FishStashHandle.cs,42,998,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Prepatching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Prepatching\FreePatchEntry.cs,22,576,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Prepatching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Prepatching\PrepatchManager.cs,396,14088,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Prepatching,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Rendering\ContentFinderCaching.cs,56,1723,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Rendering,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Rendering\DDSLoader.cs,189,6060,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Rendering,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Rendering\DynamicDrawManagerPatches.cs,231,7221,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Rendering,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Rendering\GraphicPatches.cs,41,1254,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Rendering,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Rendering\PawnCacheRendererPatches.cs,77,2989,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Rendering,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Rendering\PrintImprovements.cs,139,4685,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Rendering,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Rendering\TextureLoadingPatches.cs,215,6970,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Rendering,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\RoomOptimizations.cs,403,13127,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\StatCaching.cs,177,5473,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\System\EqualityComparerOptimization.cs,223,7717,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,System,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\System\ReflectionCaching.cs,1184,39941,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,System,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ThingCompCaching.cs,89,3088,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ThingFilterPatches.cs,258,9029,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ThingOwnerUtilityCaching.cs,191,6373,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ThingPatches.cs,111,4016,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\ThoughtWorker_Precept_AltarSharingOptimization.cs,95,3100,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\TickManagerPatches.cs,56,1579,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\UtilityPatches.cs,61,1827,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\UtilityPrepatches.cs,96,2976,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,root,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\CellIndexExtensions.cs,51,2392,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\CollectionExtensions.cs,338,9261,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\DebugActions.cs,90,2866,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\Exposable.cs,44,1360,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\GUIHelper.cs,19,693,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\Is.cs,20,733,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\KeyedList.cs,348,8075,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\MiscExtensions.cs,167,5964,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\PooledArray.cs,152,3685,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\ReflectionExtensions.cs,195,5774,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\StringExtensions.cs,35,1400,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\ThingHelper.cs,13,494,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\ThingPositionComparer.cs,16,571,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+Performance-Fish,Source\PerformanceFish\Utility\TickHelper.cs,36,1298,MPL-2.0,max 1.5,copiar/adaptar con MPL por archivo,SÍ,Utility,Barrido en planes/FISH_MAP.md
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Containers\CachedObjectTick.cs,133,4662,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Containers\CachedValueTick.cs,55,1593,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Containers\CachedValueUpdate.cs,23,637,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Containers\Stats.cs,84,3813,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\DebugTools\Debugging.cs,127,5183,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\DebugTools\Profiling.cs,104,3387,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Bases\Optimization.cs,249,9989,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Bases\OptimizationType.cs,12,208,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_Misc.cs,9,247,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_RefreshRate.cs,40,1364,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_UITweaks.cs,8,264,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_BuildCopyCommandUtility_FindAllowedDesignator.cs,44,1757,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Building_Door_DoorRotationAt.cs,64,2238,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Building_Door_FreePassage.cs,45,1637,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Building_Door_TicksToOpenNow.cs,45,1639,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_ForbidUtility_IsForbidden.cs,70,2720,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Frame_WorkToBuild.cs,43,1556,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_GenCelestial_CurCelestialSunGlow.cs,44,1675,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_GenTemperature_AverageTemperatureAtTileForTwelfth.cs,47,1833,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_InspectGizmoGrid_DrawInspectGizmoGridFor.cs,100,4278,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdExtreme.cs,43,1655,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdMajor.cs,45,1653,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdMinor.cs,45,1653,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Need_Beauty_CurrentInstantBeauty.cs,47,1761,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnCollisionPosOffsetFor.cs,44,1722,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnUtility_IsInvisible.cs,52,1939,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnUtility_IsTeetotaler.cs,44,1578,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_DrawPos.cs,85,2917,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_InteractionsTracker_CurrentSocialMode.cs,43,1713,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_LabelCache.cs,64,2799,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PlantFallColors_GetFallColorFactor.cs,47,1805,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_QuestUtility_IsQuestLodger.cs,44,1651,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_SkillRecord_LearnRateFactor.cs,43,1627,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_ThoughtHandler_TotalMoodOffset.cs,46,1662,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_FasterGetCompReplacement.cs,667,27105,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_HediffDef_PossibleToDevelopImmunityNaturally.cs,49,1596,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_StatWorker_MarketValue_CalculableRecipe.cs,45,1473,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_WorldGrid_LongLatOf.cs,51,1533,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ExpectationsUtility_CurrentExpectationForMap.cs,59,2095,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ExpectationsUtility_CurrentExpectationForPawn.cs,59,2103,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Faction_FactionOfPlayer.cs,38,1119,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_JobDriver_CheckCurrentToilEndOrFail.cs,63,2571,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ReflectionCache.cs,122,5679,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_SteamManager_Update.cs,28,796,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Text_CalcSize.cs,62,2623,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Thing_AmbientTemperature.cs,51,1899,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Misc\Optimization_DisableSounds_Update.cs,29,1163,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Misc\Optimization_FixDuplicateXMLNodes.cs,80,3399,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Optimizing\Optimization_WindManager_WindManagerTick.cs,47,1963,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_JobGiver_ConfigurableHostilityResponse.cs,43,1481,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Pawn_JobTracker_DetermineNextConstantThinkTreeJob.cs,47,1650,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Plant_TickLong.cs,122,4444,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_AlertsReadoutOnGUI_Prefix.cs,97,3697,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_DoPlaySettings_DoPlaySettings.cs,51,2046,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_DoPlaySettings_DoTimespeedControls.cs,127,4860,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_MainButtonsRoot_DoButtons.cs,60,2119,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_ResourceReadoutOnGUI.cs,32,1007,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_UIToggle.cs,86,3772,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Optimizations\WIP\Optimization_Thing_Spawned.cs,46,1579,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\PerformanceOptimizerMod.cs,127,4566,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\PerformanceOptimizerSettings.cs,137,5943,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Properties\AssemblyInfo.cs,35,1407,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Startup.cs,22,656,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Utilities\Logging.cs,40,1298,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Utilities\ModCompatUtility.cs,30,928,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.2\Source\PerformanceOptimizer\Utilities\SettingsHelper.cs,287,13173,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Containers\CachedObjectTick.cs,133,4662,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Containers\CachedValueTick.cs,55,1593,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Containers\CachedValueUpdate.cs,23,637,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Containers\Stats.cs,84,3813,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\DebugTools\Debugging.cs,127,5201,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\DebugTools\Profiling.cs,104,3387,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Bases\Optimization.cs,249,9952,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Bases\OptimizationType.cs,12,208,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_Misc.cs,9,247,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_RefreshRate.cs,40,1364,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_UITweaks.cs,8,264,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_BuildCopyCommandUtility_FindAllowedDesignator.cs,44,1757,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Building_Door_DoorRotationAt.cs,64,2238,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Building_Door_FreePassage.cs,45,1637,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Building_Door_TicksToOpenNow.cs,45,1639,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_ForbidUtility_IsForbidden.cs,70,2720,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_FormCaravanComp_AnyActiveThreatNow.cs,45,1680,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Frame_WorkToBuild.cs,43,1556,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_GenCelestial_CurCelestialSunGlow.cs,44,1675,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_GenTemperature_AverageTemperatureAtTileForTwelfth.cs,47,1833,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_IdeoUtility_GetStyleDominance.cs,47,1758,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_InspectGizmoGrid_DrawInspectGizmoGridFor.cs,100,4278,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdExtreme.cs,43,1655,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdMajor.cs,45,1653,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdMinor.cs,45,1653,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Need_Beauty_CurrentInstantBeauty.cs,47,1761,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnCollisionPosOffsetFor.cs,44,1722,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnUtility_IsInvisible.cs,52,1939,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnUtility_IsTeetotaler.cs,44,1578,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_DrawPos.cs,85,2917,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_InteractionsTracker_CurrentSocialMode.cs,43,1713,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_LabelCache.cs,64,2799,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PlantFallColors_GetFallColorFactor.cs,47,1805,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_QuestUtility_IsQuestLodger.cs,44,1651,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_SkillRecord_LearnRateFactor.cs,43,1627,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_ThoughtHandler_TotalMoodOffset.cs,46,1662,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_FasterGetCompReplacement.cs,671,27696,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_HediffDef_PossibleToDevelopImmunityNaturally.cs,49,1596,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_IdeoBuildingPresenceDemand_BuildingPresent.cs,29,1073,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_StatWorker_MarketValue_CalculableRecipe.cs,45,1473,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_WorldGrid_LongLatOf.cs,50,1516,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ExpectationsUtility_CurrentExpectationForMap.cs,59,2095,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ExpectationsUtility_CurrentExpectationForPawn.cs,59,2103,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Faction_FactionOfPlayer.cs,38,1119,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_FixDuplicateXMLNodes.cs,75,2728,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_JobDriver_CheckCurrentToilEndOrFail.cs,63,2571,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ReflectionCache.cs,122,5679,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_SteamManager_Update.cs,28,796,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Text_CalcSize.cs,62,2623,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Thing_AmbientTemperature.cs,51,1899,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Thing_Spawned.cs,46,1579,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Misc\Optimization_DisableSounds_Update.cs,29,1163,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Optimizing\Optimization_WindManager_WindManagerTick.cs,47,1963,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_JobGiver_ConfigurableHostilityResponse.cs,43,1481,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Pawn_JobTracker_DetermineNextConstantThinkTreeJob.cs,47,1650,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Plant_TickLong.cs,122,4444,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Precept_RoleMulti_RecacheActivity.cs,58,2070,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Precept_RoleSingle_RecacheActivity.cs,57,2040,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_AlertsReadoutOnGUI_Prefix.cs,97,3697,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_DoPlaySettings_DoPlaySettings.cs,51,2046,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_DoPlaySettings_DoTimespeedControls.cs,127,4860,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_MainButtonsRoot_DoButtons.cs,60,2119,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_ResourceReadoutOnGUI.cs,32,1007,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_UIToggle.cs,86,3772,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Optimizations\WIP\Optimization_MindState.cs,95,3490,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\PerformanceOptimizerMod.cs,127,4598,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\PerformanceOptimizerSettings.cs,141,6067,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Properties\AssemblyInfo.cs,35,1407,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Startup.cs,22,656,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Utilities\Logging.cs,40,1298,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Utilities\ModCompatUtility.cs,30,928,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.3\Source\PerformanceOptimizer\Utilities\SettingsHelper.cs,293,13669,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Containers\CachedObjectTick.cs,133,4662,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Containers\CachedValueTick.cs,55,1593,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Containers\CachedValueUpdate.cs,23,637,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Containers\Stats.cs,84,3790,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\DebugTools\Debugging.cs,127,5165,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Bases\Optimization.cs,253,10455,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Bases\OptimizationType.cs,12,208,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_Misc.cs,9,247,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_RefreshRate.cs,40,1367,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_UITweaks.cs,8,264,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_BuildCopyCommandUtility_FindAllowedDesignator.cs,44,1696,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Building_Door_DoorRotationAt.cs,64,2199,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Designator_CreateReverseDesignationGizmo.cs,47,1837,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_ForbidUtility_IsForbidden.cs,70,2724,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_FormCaravanComp_AnyActiveThreatNow.cs,45,1680,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Frame_WorkToBuild.cs,43,1556,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_GenCelestial_CurCelestialSunGlow.cs,44,1635,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_IdeoUtility_GetStyleDominance.cs,47,1718,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_InspectGizmoGrid_DrawInspectGizmoGridFor.cs,96,4417,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdExtreme.cs,43,1614,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdMajor.cs,45,1612,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdMinor.cs,45,1612,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Need_Beauty_CurrentInstantBeauty.cs,46,1696,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnCollisionPosOffsetFor.cs,44,1679,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnUtility_IsInvisible.cs,52,1900,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnUtility_IsTeetotaler.cs,44,1538,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_DrawPos.cs,85,2882,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_InteractionsTracker_CurrentSocialMode.cs,43,1713,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PlantFallColors_GetFallColorFactor.cs,47,1765,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_QuestUtility_IsQuestLodger.cs,44,1611,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_SkillRecord_LearnRateFactor.cs,43,1586,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_ThoughtHandler_TotalMoodOffset.cs,46,1621,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_FasterGetCompReplacement.cs,731,30266,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_HediffDef_PossibleToDevelopImmunityNaturally.cs,49,1572,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_IdeoBuildingPresenceDemand_BuildingPresent.cs,24,949,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_StatWorker_MarketValue_CalculableRecipe.cs,45,1443,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_WorldGrid_LongLatOf.cs,50,1495,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ExpectationsUtility_CurrentExpectationForMap.cs,59,2095,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ExpectationsUtility_CurrentExpectationForPawn.cs,59,2103,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Faction_FactionOfPlayer.cs,38,1119,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_FixDuplicateXMLNodes.cs,75,2728,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_JobDriver_CheckCurrentToilEndOrFail.cs,63,2571,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ReflectionCache.cs,122,5679,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_SteamManager_Update.cs,28,796,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Text_CalcSize.cs,62,2623,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Thing_AmbientTemperature.cs,51,1899,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Thing_Spawned.cs,46,1579,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Misc\Optimization_DisableSounds_Update.cs,29,1164,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Optimizing\Optimization_WindManager_WindManagerTick.cs,43,1923,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_JobGiver_ConfigurableHostilityResponse.cs,43,1459,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Plant_TickLong.cs,112,4237,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Precept_RoleMulti_RecacheActivity.cs,58,2035,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Precept_RoleSingle_RecacheActivity.cs,57,2040,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_AlertsReadoutOnGUI_Prefix.cs,97,3713,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_DoPlaySettings_DoPlaySettings.cs,51,2046,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_DoPlaySettings_DoTimespeedControls.cs,120,4721,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_MainButtonsRoot_DoButtons.cs,60,2177,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_ResourceReadoutOnGUI.cs,32,1002,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_UIToggle.cs,78,3639,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Optimizations\WIP\Optimization_MindState.cs,95,3490,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\PerformanceOptimizerMod.cs,126,4863,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\PerformanceOptimizerSettings.cs,141,6090,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Properties\AssemblyInfo.cs,35,1407,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Startup.cs,19,605,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Utilities\Logging.cs,41,1321,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Utilities\ModCompatUtility.cs,44,1514,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.4\Source\PerformanceOptimizer\Utilities\SettingsHelper.cs,284,13355,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Containers\CachedObjectTick.cs,123,4321,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Containers\CachedValueTick.cs,45,1276,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Containers\CachedValueUpdate.cs,23,637,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Containers\Stats.cs,84,3790,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\DebugTools\Debugging.cs,127,5165,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Bases\Optimization.cs,260,10656,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Bases\OptimizationType.cs,12,208,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_Misc.cs,9,247,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_RefreshRate.cs,40,1367,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_UITweaks.cs,8,264,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_BuildCopyCommandUtility_FindAllowedDesignator.cs,44,1696,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Designator_CreateReverseDesignationGizmo.cs,47,1837,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_ForbidUtility_IsForbidden.cs,70,2724,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_FormCaravanComp_AnyActiveThreatNow.cs,45,1680,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Frame_WorkToBuild.cs,43,1556,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_GenCelestial_CurCelestialSunGlow.cs,44,1635,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_IdeoUtility_GetStyleDominance.cs,47,1718,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_InspectGizmoGrid_DrawInspectGizmoGridFor.cs,96,4417,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdExtreme.cs,43,1614,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdMajor.cs,45,1612,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdMinor.cs,45,1612,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Need_Beauty_CurrentInstantBeauty.cs,46,1696,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnCollisionPosOffsetFor.cs,44,1679,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnUtility_IsInvisible.cs,52,1923,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnUtility_IsTeetotaler.cs,44,1538,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_DrawPos.cs,85,2882,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_InteractionsTracker_CurrentSocialMode.cs,43,1713,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PlantFallColors_GetFallColorFactor.cs,47,1765,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_QuestUtility_IsQuestLodger.cs,44,1611,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_SkillRecord_LearnRateFactor.cs,43,1586,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_ThoughtHandler_TotalMoodOffset.cs,46,1621,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_FasterGetCompReplacement.cs,731,30280,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_HediffDef_PossibleToDevelopImmunityNaturally.cs,49,1572,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_IdeoBuildingPresenceDemand_BuildingPresent.cs,24,949,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_StatWorker_MarketValue_CalculableRecipe.cs,45,1443,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_WorldGrid_LongLatOf.cs,50,1495,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ExpectationsUtility_CurrentExpectationForMap.cs,59,2095,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ExpectationsUtility_CurrentExpectationForPawn.cs,59,2103,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Faction_FactionOfPlayer.cs,38,1119,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_FixDuplicateXMLNodes.cs,75,2728,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_JobDriver_CheckCurrentToilEndOrFail.cs,63,2571,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_ReflectionCache.cs,122,5679,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_SteamManager_Update.cs,28,796,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Text_CalcSize.cs,62,2623,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Thing_AmbientTemperature.cs,51,1899,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Inefficient\Optimization_Thing_Spawned.cs,46,1579,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Misc\Optimization_DisableSounds_Update.cs,29,1164,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Optimizing\Optimization_WindManager_WindManagerTick.cs,43,1923,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Building_Door_CheckClearReachabilityCacheBecauseOpenedOrClosed.cs,42,1502,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_JobGiver_ConfigurableHostilityResponse.cs,43,1459,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Plant_TickLong.cs,112,4237,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Precept_RoleMulti_RecacheActivity.cs,58,2035,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Precept_RoleSingle_RecacheActivity.cs,57,2040,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_AlertsReadoutOnGUI_Prefix.cs,98,3730,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_DoPlaySettings_DoPlaySettings.cs,52,2063,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_DoPlaySettings_DoTimespeedControls.cs,121,4738,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_MainButtonsRoot_DoButtons.cs,60,2177,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_ResourceReadoutOnGUI.cs,32,1002,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_UIToggle.cs,78,3639,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Optimizations\WIP\Optimization_MindState.cs,95,3490,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\PerformanceOptimizerMod.cs,133,5262,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\PerformanceOptimizerSettings.cs,141,6090,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Properties\AssemblyInfo.cs,35,1407,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Startup.cs,19,605,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Utilities\Logging.cs,41,1321,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Utilities\ModCompatUtility.cs,44,1514,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.5\Source\PerformanceOptimizer\Utilities\SettingsHelper.cs,284,13355,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Containers\CachedObjectTick.cs,123,4321,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Containers\CachedValueTick.cs,45,1276,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Containers\CachedValueUpdate.cs,23,637,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Containers\Stats.cs,84,3790,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\DebugTools\Debugging.cs,127,5165,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Bases\Optimization.cs,260,10656,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Bases\OptimizationType.cs,12,208,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_Misc.cs,9,247,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_RefreshRate.cs,40,1367,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Bases\Optimization_UITweaks.cs,8,264,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_BuildCopyCommandUtility_FindAllowedDesignator.cs,44,1696,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_CompOverseerSubject_CanGoFeral.cs,44,1547,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Designator_CreateReverseDesignationGizmo.cs,47,1837,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_ForbidUtility_IsForbidden.cs,108,4694,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Frame_WorkToBuild.cs,43,1556,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_GenCelestial_CurCelestialSunGlow.cs,44,1635,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_GravshipUtility_GetPlayerGravEngine.cs,68,3133,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_IdeoUtility_GetStyleDominance.cs,47,1718,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_InspectGizmoGrid_DrawInspectGizmoGridFor.cs,96,4409,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MentalBreaker_BreakThresholdExtreme.cs,43,1614,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_MoodThresholdExtensions_CurrentMoodThresholdFor.cs,44,1648,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Need_Beauty_CurrentInstantBeauty.cs,46,1696,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnCollisionPosOffsetFor.cs,44,1679,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnUtility_IsInvisible.cs,52,1923,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PawnUtility_IsTeetotaler.cs,44,1538,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_DrawPos.cs,85,2882,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_Pawn_InteractionsTracker_CurrentSocialMode.cs,43,1713,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_PlantFallColors_GetFallColorFactor.cs,47,1765,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_QuestUtility_IsQuestLodger.cs,44,1611,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_SkillRecord_LearnRateFactor.cs,43,1586,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\CacheWithRefresh\Optimization_ThoughtHandler_TotalMoodOffset.cs,46,1621,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_FasterGetCompReplacement.cs,639,26153,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_HediffDef_PossibleToDevelopImmunityNaturally.cs,49,1572,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_Pawn_PsychicEntropyTracker_CachedStatDef.cs,111,7035,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Cache\Optimization_StatWorker_MarketValue_CalculableRecipe.cs,45,1443,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Misc\Optimization_DisableSounds_Update.cs,29,1164,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Optimizing\Optimization_WindManager_WindManagerTick.cs,43,1923,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_JobGiver_ConfigurableHostilityResponse.cs,43,1459,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Plant_TickLong.cs,112,4237,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Precept_RoleMulti_RecacheActivity.cs,58,2035,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\Throttling\Optimization_Precept_RoleSingle_RecacheActivity.cs,57,2040,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_AlertsReadoutOnGUI_Prefix.cs,98,3730,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_ColonistBarColonistDrawer_DrawIcons.cs,91,3257,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_DoPlaySettings_DoPlaySettings.cs,52,2053,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_DoPlaySettings_DoTimespeedControls.cs,121,4738,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_MainButtonsRoot_DoButtons.cs,60,2177,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_ResourceReadoutOnGUI.cs,32,1002,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Optimizations\UITweaks\Optimization_UIToggle.cs,78,3639,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\PerformanceOptimizerMod.cs,133,5262,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\PerformanceOptimizerSettings.cs,141,6090,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Startup.cs,19,605,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Utilities\Logging.cs,41,1321,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Utilities\ModCompatUtility.cs,44,1514,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+PerformanceOptimizer,1.6\Source\PerformanceOptimizer\Utilities\SettingsHelper.cs,284,13355,MIT,max 1.6,copiar/adaptar con aviso,SÍ,PerformanceOptimizer,Prior art 1.6; ver ficha
+RimWorld-ModularPerformanceTweaks,ApparelPickTweak.cs,435,16681,MIT,1.7 nativo,solo lectura; reimplementar,NO,root,Ver ficha
+RimWorld-ModularPerformanceTweaks,CalmFleeTweak.cs,257,8196,MIT,1.7 nativo,solo lectura; reimplementar,NO,root,Ver ficha
+RimWorld-ModularPerformanceTweaks,ColonyPerformanceTweaksMod.cs,197,5649,MIT,1.7 nativo,solo lectura; reimplementar,NO,root,Ver ficha
+RimWorld-ModularPerformanceTweaks,EnemyScanTweak.cs,238,8488,MIT,1.7 nativo,solo lectura; reimplementar,NO,root,Ver ficha
+RimWorld-ModularPerformanceTweaks,GatherableBatchingTweak.cs,59,2252,MIT,1.7 nativo,solo lectura; reimplementar,NO,root,Ver ficha
+RimWorld-ModularPerformanceTweaks,ItemAccessibilityTweak.cs,151,5459,MIT,1.7 nativo,solo lectura; reimplementar,NO,root,Ver ficha
+RimWorld-ModularPerformanceTweaks,MeleeAnimationIdleTweak.cs,61,2551,MIT,1.7 nativo,solo lectura; reimplementar,NO,root,Ver ficha
+RimWorld-ModularPerformanceTweaks,PenFoodCacheTweak.cs,205,7731,MIT,1.7 nativo,solo lectura; reimplementar,NO,root,Ver ficha
+SimplyMoreFPS,src\Smf.Camera\CameraKernel.cs,371,16213,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Camera\KernelContracts.cs,485,18275,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Camera\tests\CameraWorkerFixture.cs,68,2161,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Camera\tests\Reference.cs,610,20321,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Dev\DevHttpServer.cs,315,9397,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Dev\DevLog.cs,74,1940,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Dev\Eval.cs,139,5195,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Dev\MainThread.cs,133,4111,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Dev\SmfDev.cs,240,7300,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\API\CameraApi.cs,77,2692,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\API\CameraGeometry.cs,113,3561,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\API\CameraGeometryPolicy.cs,60,2449,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\API\CameraGeometryProviders.cs,197,6102,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\API\CameraProviders.cs,219,6052,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\API\CameraScalarOverrides.cs,103,4463,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\API\WorldOverlayApi.cs,85,3262,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\AdaptiveTps\AdaptiveTps.cs,23,839,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\AntiAliasing\AntiAliasing.cs,126,4541,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\AsAboveSoBelow\AsAboveSoBelow.cs,195,8554,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\CameraPlus\CameraPlus.cs,124,5003,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\CameraPlus\CameraPlusEdges.cs,68,2311,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\Compat.cs,98,3552,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\FollowMe\FollowMe.cs,47,1448,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\FpsStabilizer\FpsStabilizer.cs,22,715,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\GameFrameBudgetCompatibility.cs,15,506,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\InteractionBubbles\InteractionBubbles.cs,33,1170,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\Nivarian\Nivarian.cs,214,7156,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\PerspectiveShift\PerspectiveShift.cs,45,1298,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\SimpleCameraSetting\SimpleCameraSetting.cs,132,4743,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Compatibility\VehicleMapFramework\VehicleMapFramework.cs,113,4879,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Performance\GameFrameBudget.cs,130,4791,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Performance\PerformanceMeter.cs,139,4804,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\BorrowedViewCache.cs,124,3453,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\CameraControl\CameraOwnershipAdapter.cs,836,30007,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\CameraControl\CameraPoseLoop.cs,151,5111,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\CameraControl\CameraProfilePackets.cs,174,5630,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\CameraControl\CameraScriptedPan.cs,109,4174,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\CameraControl\CameraWorkerContract.cs,149,4058,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\CameraControl\ForeignCameraChanges.cs,34,921,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\CameraControl\NativeCameraBridge.cs,582,22495,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\CameraControl\NativeCameraControls.cs,406,15028,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\CameraControl\ScrollViewInput.cs,103,3036,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\ColorCorrectionEffect.cs,108,3272,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\GuiRasterCapture.cs,801,29658,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\GuiShaderResources.cs,237,9235,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\HybridRuntime.cs,214,8055,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\HybridSession.cs,912,34599,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\IMapImageEffect.cs,13,278,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\Lifecycle\DispatchCancellationQueue.cs,41,1373,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\Lifecycle\LifecycleCoordinator.cs,677,21461,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\LinuxRendererApi.cs,671,24277,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\Mac\MacCurrentTarget.cs,76,3060,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\Mac\MacNativeTarget.cs,54,2134,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\Mac\MacRendererApi.cs,785,30283,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\Mac\MacTerminalDiagnostics.cs,212,8743,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\Mac\MacUnityModule.cs,128,4992,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\Mac\NativeImports.cs,111,5007,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\Mac\RelativeBundleRoute.cs,61,2112,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\MapCoverageCapture.cs,1181,40175,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\MapImageEffects.cs,113,3395,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\MapSceneReadiness.cs,15,491,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\NativeModule.cs,128,4368,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\RendererAcknowledgementState.cs,144,5362,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\RendererDiagnostics.cs,160,5706,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\RendererFailureNotice.cs,72,2056,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\RendererWindowStartup.cs,118,3291,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\RimWorldSceneOwner.cs,333,11067,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\ScreenMeshCapture.cs,171,4368,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\SelectionOverlayCapture.cs,188,6882,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\SessionContracts.cs,228,6469,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\Shaders\GuiShaderBundleAssembler.cs,644,26452,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\WindowsCompositionCadence.cs,126,4068,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\WindowsGameWindow.cs,137,5216,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\Rendering\WindowsRendererApi.cs,626,22304,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Mod\SmfMod.cs,125,4711,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Shared\CameraMotion.cs,549,21808,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Shared\CameraMotionBounds.cs,109,4577,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,src\Smf.Shared\CameraProfile.cs,239,10088,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,tests\Smf.Tests\CameraBoundsTests.cs,212,9183,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,tests\Smf.Tests\CameraProfileTests.cs,161,7237,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,tests\Smf.Tests\CameraTests.cs,430,16189,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,tests\Smf.Tests\LifecycleTests.cs,192,7716,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+SimplyMoreFPS,tests\Smf.Tests\Program.cs,29,798,MIT,nativo DXGI,solo conceptos; no aplica a Vulkan,NO,root,No copiar C++
+YetAnotherOptimizer,Source\Bench\YaOpt.Bench\Program.cs,909,23690,MIT,1.7 nativo,solo lectura; reimplementar,NO,Bench,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\AssemblyAttributes.cs,19,1030,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\CompatibilityChecker.cs,265,9234,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\CompatibilityDef.cs,65,1752,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Defines\CompatibilityDefines.cs,206,6198,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\AiTickProbe.Dump.cs,1723,75286,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\AiTickProbe.Patches.cs,1061,40573,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\AiTickProbe.cs,2346,89612,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\AlertThrottleHelper.cs,183,5615,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\AllTypesCache.cs,71,2546,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\BackstoryMatchCache.cs,143,4127,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\BeautyFastPath.cs,1022,35748,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\BedRestStatCache.cs,74,2937,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\BiomeAnimalIndex.cs,267,8580,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\CacheWarmer.cs,73,1990,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\CameraHelper.cs,70,2030,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ClosestSearchValidatorOrder.cs,318,11341,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\CorpseRenderState.cs,15,299,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\CrashLogEnhancer.cs,420,13741,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\DeathThoughtsHelper.cs,587,17933,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\DebugHelper.cs,259,8602,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\DefInjectionHelper.cs,64,2015,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\DefLookupCacheHelper.cs,379,14542,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\DefLookupIndex.cs,1048,36305,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\DriverConditionCadence.cs,486,18415,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\DrugPolicyCache.cs,266,7474,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\DrugScheduleCache.cs,158,3960,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\EmptyCompTickCompatibility.cs,49,1320,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\EmptyHediffCompTickCompatibility.cs,49,1341,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ExosuitXmlBackCompatFast.cs,142,4187,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\FightTargetReuse.cs,230,7168,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\FleckCreateHelper.cs,31,1351,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\FleckInstancingHelper.cs,187,6154,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\FleckTickHelper.cs,46,1638,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\FloatMenuThrottle.cs,67,3148,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\FoodPlantSearchHelper.cs,105,5571,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GasGridOptimizer.cs,293,7540,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GeneNotificationBatch.cs,133,3941,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GeneTickSkip.cs,411,13612,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GeneTickSkipCompatibility.cs,28,926,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GenerationDefCaches.cs,160,4313,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GenerationOptimizationCompat.cs,94,4040,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GenerationStatMemo.cs,41,1204,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GiddyUpOffsetCache.cs,270,8133,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GlowGridOptimizer.cs,858,23026,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GppCompatibility.cs,314,12642,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GridOptimizationCompat.cs,124,4248,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\GrowerScanThrottle.cs,314,10701,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\HarGearCaches.cs,62,2048,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\HarTraitCandidates.cs,140,3983,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\HarmonyExtensions.cs,113,3193,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\HatweakerPositionPatch.cs,128,4743,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\HediffCompTickCache.cs,564,18466,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\HostileTargetPresence.cs,170,6857,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\IdeoHelper.cs,72,1763,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\IdeoLocalHolderGate.cs,110,3381,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\IdleHelper.cs,146,4851,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\IdlePatherSkip.cs,64,2877,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ImmunityCache.cs,75,2103,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\InertDefWorkers.cs,34,1178,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\JobDriverFactory.cs,77,2593,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ListerBuildingsCache.cs,147,3697,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ListerThingsHelper.cs,399,12586,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ListerThingsIndexer.cs,116,2884,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\LyingPatherSkip.cs,66,2742,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\MaintainPostureSkip.cs,115,3953,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\MapDrawItemCache.cs,554,17721,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\MapMeshUpdateThrottle.cs,124,3103,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\MapPawnsHelper.cs,119,3269,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\MapRenderMicroBench.cs,391,13036,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\MapRenderProfiler.cs,567,18319,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\MaterialFactCache.cs,176,4509,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\MaterialPrepareState.cs,47,1183,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\MiscHelper.cs,41,895,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\OverclockCompatibility.cs,169,5535,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ParallelPreDrawHelper.cs,555,15592,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PatchConflictDetector.cs,728,29485,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PatchConflictGuard.cs,335,10485,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PatherTickProbe.Detail.cs,885,30731,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PatherTickProbe.cs,558,19958,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\Pathfinding\CellDeltaStamp.cs,41,1037,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\Pathfinding\DoorsOverlayScheduler.cs,86,2499,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\Pathfinding\OptimizedDoorsJob.cs,126,4068,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\Pathfinding\OptimizedPathFinderJob.cs,215,7011,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\Pathfinding\PathFindNowBarrier.cs,25,1071,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\Pathfinding\PathfindingOptimizationCompat.cs,85,3273,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\Pathfinding\ScratchTouch.cs,70,2428,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnApparelPairCache.cs,141,3760,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnGearEnvironment.cs,149,4445,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnGearPools.cs,169,4628,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnGearRebuild.cs,1419,40641,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnGearRebuildCompat.cs,425,13607,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnGearSessionCaches.cs,238,7452,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnGenerationIndexCompat.cs,353,11090,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnInvisibilityCache.cs,283,10089,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnLabelCacheStore.cs,99,2190,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnMatrixHelper.cs,187,6320,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnRelationIndex.cs,242,6653,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PawnShamblerCache.cs,32,811,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PostInheritanceFastMerge.cs,333,11157,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PreceptTickCache.cs,651,21394,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PreceptTickCompatibility.cs,29,1003,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PreceptTickProbe.Patches.cs,73,2439,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\PreceptTickProbe.cs,282,9676,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ProfilerFlameExporter.cs,619,17743,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\QuestGenerationOptimizationCompat.cs,111,3632,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\QuestPointsUtility.cs,145,3303,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\QuestRootCache.cs,60,1621,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\QuestSelectionUtility.cs,168,4773,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\RCellFinderCache.cs,99,2479,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\RefuelSearchCache.cs,111,2704,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\RefuelWorkCandidates.cs,129,3112,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\RegionProcessorDistanceFilter.cs,92,4047,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\RegionQueryFast.cs,55,1811,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\RloCompatibility.cs,80,2415,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\RoomContentCache.cs,213,6084,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\SilhouetteHelper.cs,200,4958,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\SleepWakeCache.cs,115,2959,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\SnapshotSortFastPath.cs,35,1361,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\SocialOpinionHelper.cs,237,8267,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\SpawnedThingsIndexer.cs,133,3361,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\StartupTiming.cs,68,1862,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\TechHediffFallback.cs,42,1350,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\TempTerrainMergeHelper.cs,120,4004,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\TerrainBeautyCache.cs,107,2989,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\TextureCache.cs,225,7040,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ThingCompTickCache.cs,625,19526,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ThingSetMakerCacheCommon.cs,60,2180,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ThingSetMakerCanGenerate.cs,190,6414,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ThingSetMakerFeasibilityCache.cs,105,2967,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ThingSetMakerSampleCache.cs,121,3846,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ThinkKeyAssignFastPath.cs,88,2897,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ThoughtUpdateCache.cs,67,1974,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ThreadLocal\ThreadLocalHelper.cs,12,265,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ThreadSafe\GreedySpinLock.cs,69,1753,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ThreadSafe\LockException.cs,19,302,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\TickCache.cs,68,2969,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ToggleTabCache.cs,85,2575,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\ToilRecursionGuard.cs,102,3214,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\TransientPool.cs,159,3879,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\TransparentDepthSort.cs,144,4175,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\TransparentDepthTimer.cs,47,1332,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\TypeLookup.cs,66,1880,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\TypeSearcher.cs,69,1879,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\UpdateCallbackHelper.cs,195,4563,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\VerbTickSkipCompatibility.cs,51,1484,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\VerbTrackSkip.cs,331,12411,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\WaitAutoAttackShortCircuit.cs,92,3664,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\WindHelper.cs,54,1138,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\WorkSpeedStatClassifier.cs,165,5555,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\WorldMapOptimizationHelper.cs,127,4977,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\WorldObjectTickCache.cs,716,21963,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\WorldObjectTickCompatibility.cs,60,1941,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\WorldPawnFast.cs,22,920,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Helpers\XPathReducer.cs,963,29339,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\DroneFactory\DroneFactory_GrowerScanThrottle.cs,133,3955,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\DroneFactory\DroneFactory_ReactivateDrone_GlobalSearch.cs,67,2015,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\Exosuit\Exosuit_GantryWork_GlobalSearch.cs,78,2269,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\HumanoidAlienRaces\AlienRace_CachedData_GetApparelFromApparelProps.cs,49,1508,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\HumanoidAlienRaces\AlienRace_GenerateTraitsValidator.cs,45,1406,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\HumanoidAlienRaces\AlienRace_HarmonyPatches_NeedLevelPostfix.cs,67,2369,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\HumanoidAlienRaces\AlienRace_HarmonyPatches_PawnCanWearPostfix.cs,69,1883,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\HumanoidAlienRaces\AlienRace_PawnGearNeutralizer.cs,55,1688,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\MorePlants\MorePlants_GrowerExtraRequirements.cs,75,2339,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\MorePlants\MorePlants_GrowerNoteFound.cs,116,2968,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\ReBuildDoorsAndCorners\ReBuildDoorsAndCorners_Graphic_AppearancesMulti_Init.cs,88,2756,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Compatibility\VEF\VEF_JobGiver_Harvest_InScan.cs,44,1257,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Debugging\HarmonyLib_Harmony_Unpatch.cs,27,508,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Debugging\RimWorld_CompExplosive.cs,40,875,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Debugging\Verse_GenExplosion_DoExplosion.cs,33,617,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\EarlyRenderPrepare.cs,282,9166,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\EarlyPatchAttribute.cs,12,263,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Exosuit_XmlBackCompat_ApplyWorker.cs,23,568,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\GiddyUp_Setup_ProcessPawnKinds.cs,23,574,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\HarmonyLib_AccessTools_AllTypes.cs,42,1517,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\LoadingProgress_DefLookupBuild.cs,101,3094,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\MultiTargets_PatchOperationMulti.cs,108,3882,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\MultiTargets_PatchOperationSingle.cs,50,1458,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\MultiTargets_PatchOperationSnapshot.cs,69,2442,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\PostInheritanceOperation_PatchQueue_ApplyXmlInheritanceOnDocument.cs,22,573,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Temp_XmlLoadTimingProbe.cs,1337,44831,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_BiomeDef_AllWildAnimals.cs,40,1066,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_DefInjectionPackage_InjectIntoDefs.cs,45,1254,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_DefInjectionPackage_SetDefFieldAtPath.cs,124,4499,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_LoadedModManager_ApplyPatches.cs,31,937,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_LoadedModManager_ClearCachedPatches.cs,33,1066,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_PlayDataLoader_ClearAllPlayData.cs,27,695,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_PlayDataLoader_HotReloadDefs.cs,26,483,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_RecipeDef_AllRecipeUsers_Index.cs,44,1381,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_ResearchPrerequisitesUtility_ComputeResearchPrerequisites.cs,40,1100,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_ResearchPrerequisitesUtility_UnlockedDefsGroupedByPrerequisites.cs,48,1333,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_ResearchProjectDef_UnlockedDefs.cs,47,1384,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_StaticConstructorOnStartupUtility_CallAll.cs,37,1043,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Early\Verse_ThinkTreeKeyAssigner_AssignSingleKey.cs,55,1594,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\GenMapUI_PawnLabel.cs,115,2719,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\ManualPatchAttribute.cs,40,834,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_ColoredText.cs,44,1374,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_ComfortableTemperature.cs,66,2291,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_ConstructDeliverResources.cs,121,4399,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_DrugTakeRecordNotifications.cs,39,1211,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_EnumHasFlag.cs,156,5581,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_FilthRate.cs,67,2224,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_GenLocalDate.cs,358,10713,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_GeneNotificationBatch.cs,78,2210,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_ListerBuildingsCache.cs,58,1443,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_MapMeshDirty.cs,82,2960,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_PawnUtility_EnemiesAreNearby.cs,103,4152,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_PsychicEntropyStatCache.cs,69,2282,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_RosalineBirthParents.cs,85,2413,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_ShamblerStateEvents.cs,82,1834,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_ThingDef_BaseStats.cs,283,8259,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\MultiTargets_ToggleTab.cs,57,1727,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Patcher.cs,225,8367,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RCellFinder_TryFindGoodAdjacentSpotToTouch.cs,56,1925,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Alert_Recalculate.cs,62,1992,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_AlertsReadout_AlertsReadoutUpdate.cs,94,3257,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_ApparelUtility_HasPartsToWear.cs,50,1597,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_BackstoryCategoryFilter_Matches.cs,34,1215,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_BeautyUtility_AverageBeautyPerceptible.cs,41,1492,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Building_TurretGun_TryFindNewTarget.cs,80,2794,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_ChildcareUtility_FindAutofeedBaby.cs,43,1153,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_ColonistBar_CheckRecacheEntries.cs,42,1052,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_DrugPolicy_Item.cs,46,1578,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Faction_TryGenerateNewLeader.cs,78,2804,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_FoodUtility_BestFoodSourceOnMap_PlantBfs.cs,101,3755,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_FoodUtility_NutritionForEater.cs,81,3015,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Frame_WorkToBuild.cs,162,4410,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_GenCelestial_CurCelestialSunGlow.cs,90,2530,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_GenHostility_HostileTo.cs,41,1031,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_GenStuff_AllowedStuffsFor.cs,41,1298,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Ideo_MemberWillingToDo.cs,38,928,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Ideo_RecachePrecepts.cs,25,554,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_InvisibilityUtility_GetAlpha.cs,46,1158,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_InvisibilityUtility_IsHiddenFromPlayer.cs,39,1078,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_InvisibilityUtility_IsPsychologicallyInvisible.cs,35,1041,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_JobDriver_Meditate_MeditationTick.cs,64,1946,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_JobGiver_AIResurrectTarget_UpdateResurrectTarget.cs,26,723,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_JobGiver_BoardOrLeaveGravship_TryGiveJob.cs,75,2084,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_JobGiver_FindOxygen_TryGiveJob.cs,30,690,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_JobGiver_MoveDrugsToInventory_GetPriority.cs,43,1450,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_JobGiver_TakeDrugsForDrugPolicy_GetPriority.cs,43,1442,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_JobGiver_Work_GiverTryGiveJobPrioritized.cs,35,1266,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_JobGiver_Work_TryIssueJobPackage.cs,32,786,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_MainMenuDrawer_MainMenuOnGUI.cs,22,588,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_NaturalRandomQuestChooser_ChooseNaturalRandomQuest.cs,70,2276,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnApparelGenerator_CanUsePair.cs,38,1387,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnApparelGenerator_CanUseStuff.cs,54,1736,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnApparelGenerator_GenerateStartingApparelFor.cs,40,1236,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnApparelGenerator_GenerateStartingApparelFor_Rebuild.cs,46,1274,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnDiedOrDownedThoughtsUtility.cs,89,2676,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnTechHediffsGenerator_GenerateTechHediffsFor.cs,196,6481,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnTechHediffsGenerator_InstallPart.cs,33,1085,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnUtility_IsTeetotaler.cs,38,981,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnWeaponGenerator_GetCommonality.cs,48,1613,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnWeaponGenerator_IsDerpWeapon.cs,49,1586,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnWeaponGenerator_TryGenerateWeaponFor.cs,40,1243,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnWeaponGenerator_TryGenerateWeaponFor_Rebuild.cs,46,1283,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Pawn_ApparelTracker_Notify_ApparelChanged.cs,27,710,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Pawn_DrugPolicyTracker_ShouldTryToTakeScheduledNow.cs,47,1801,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_PawnsFinder_AllAlive_FreeColonistsAndPrisoners.cs,42,1266,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_QuestUtility_GenerateQuestAndMakeAvailable.cs,111,3031,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_QuestUtility_IsQuestLodger.cs,54,1296,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_RefuelWorkCandidates.cs,57,1419,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_RefuelWorkGiverUtility.cs,58,1747,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_RitualObligationTrigger_Date_Tick.cs,141,4975,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_SituationalThoughtHandler_UpdateAllMoodThoughts.cs,36,1447,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_StatUtility_SetStatValueInList.cs,24,589,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_StatWorker_GetValueAbstract_TerrainBeautyCache.cs,51,1958,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_StatWorker_GetValue_IntervalCache.cs,176,6853,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_StatWorker_MarketValue_CalculableRecipe.cs,48,1369,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_ThingSetMakerByTotalStatUtility_GenerateDefsWithPossibleTotalValue.cs,35,1362,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_ThingSetMaker_MarketValue_CanGenerateSub.cs,93,3175,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_ThingSetMaker_MarketValue_GeneratePossibleDefs.cs,68,2606,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Toils_Bed_BedNoLongerUsable.cs,29,599,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Toils_LayDown_ApplyBedRelatedEffects.cs,97,3399,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_Toils_LayDown_LayDown.cs,52,1393,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_WorkGiver_GrowerHarvest_HasJobOnCell.cs,27,768,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_WorkGiver_GrowerSow_ExtraRequirements.cs,33,1001,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_WorkGiver_GrowerSow_JobOnCell.cs,29,862,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\RimWorld_WorkGiver_Grower_ExtraRequirements.cs,39,1409,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse.ProfilerUI_Window_FrameProfiler_DrawTitleBar.cs,41,1446,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse.Sound_SampleOneShotManager_CanAddPlayingOneShot.cs,66,1910,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse.Sound_SampleOneShotManager_SampleOneShotManagerUpdate.cs,63,2069,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse.Sound_SampleOneShotManager_TryAddPlayingOneShot.cs,52,1571,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_AttackTargetFinder_BestAttackTarget.cs,134,4358,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_AttackTargetFinder_FriendlyFireConeTargetScoreOffset.cs,130,4017,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_JobDriver_CheckCurrentToilEndOrFail.cs,34,1154,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_JobDriver_TryActuallyStartNextToil.cs,33,1037,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_JobDriver_TryActuallyStartNextToil_ConditionCadence.cs,40,1394,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_JobDriver_Wait_CheckForAutoAttack.cs,30,931,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_JobGiver_Wander_TryGiveJob.cs,26,638,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_JobUtility_TryStartErrorRecoverJob.cs,37,1446,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_Job_MakeDriver.cs,46,1585,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_Pawn_JobTracker_EndCurrentJob.cs,75,2721,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_Pawn_MindState_Notify_DamageTaken.cs,33,1171,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_Pawn_PathFollower_PatherTick.cs,73,2805,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_AI_ThinkNode_PrioritySorter_TryIssueJobPackage.cs,151,4121,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ConnectivitySource_UpdateIncrementally.cs,81,2740,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_DynamicDrawManager_DrawDynamicThings.cs,29,733,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_DynamicDrawManager_DrawDynamicThings_ParallelMaterialUpdate.cs,27,708,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_DynamicDrawManager_PreDrawVisibleThings.cs,64,1940,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_FleckManager_Constructor.cs,33,1136,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_FleckManager_CreateFleck.cs,54,2360,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_FleckManager_FleckManagerTick.cs,51,2040,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_FloatMenuMap_DoWindowContents.cs,110,4325,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_FreezeManager_DoCellSteadyEffects.cs,37,1155,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_FreezeManager_DoWaterFreezing.cs,30,922,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Game_ClearCaches.cs,19,415,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Game_LoadGame.cs,25,405,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Game_UpdatePlay.cs,88,2874,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GasGrid_SetDirect.cs,68,1784,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GasGrid_Tick.cs,26,567,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GenClosest_ClosestThingReachable_GlobalValidator.cs,63,2362,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GenClosest_ClosestThing_Global_Reachable_ValidateThing.cs,69,2607,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GenTemperature_SafeTemperatureRange.cs,54,1999,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GenTicks_GetCameraUpdateRate.cs,66,1831,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GenTypes_IsSealedWithCache.cs,25,545,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GlowGrid_DevDirtyRect.cs,38,941,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GlowGrid_DirtyCell.cs,32,787,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GlowGrid_DirtyLightsAround.cs,25,639,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GlowGrid_GlowGridUpdate_First.cs,33,1066,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_GlowGrid_Registration.cs,120,3132,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Graphic_Fleck_DrawFleck.cs,53,1936,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Graphic_Multi_Init.cs,128,4019,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_HediffComp_Invisibility_CompPostPostAdd.cs,33,983,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_HediffComp_Invisibility_CompPostPostRemoved.cs,32,917,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_HediffComp_Invisibility_CompPostTick.cs,37,1168,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_HediffComp_Invisibility_VisibilityEvents.cs,55,1637,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_HediffSet_DirtyCache.cs,31,842,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_HediffSet_HasHediffBlocksSleeping.cs,32,864,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Hediff_Shambler_TickInterval.cs,64,2184,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_IntVec3_AngleFlat.cs,43,1088,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ListerThings_Add.cs,110,4012,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ListerThings_Clear.cs,24,496,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ListerThings_Constructor.cs,25,584,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ListerThings_Contains.cs,38,1016,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ListerThings_Remove.cs,214,7649,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_MapPawns_FreeColonistsAndPrisoners.cs,41,1051,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PathFinderJob_Execute.cs,36,1143,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PathFinderMapData_GatherData.cs,112,3524,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PathFinder_Dispose.cs,32,1033,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PathFinder_FindPathNow.cs,63,2306,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PathFinder_FindPathNow_DoorsJob.cs,92,3220,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PathFinder_ForceCompleteScheduledJobs.cs,38,1192,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PathFinder_GetOrCreateGridJobOutput.cs,43,1338,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PathFinder_ScheduleBatchedPathJobs.cs,98,3646,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PathGridDoorsBlockedJob_Execute.cs,31,964,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PawnGenerator_GenerateGenes.cs,36,1072,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PawnGenerator_GeneratePawnRelations.cs,49,1365,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PawnGenerator_GenerateTraitsFor.cs,38,1070,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PawnRenderNodeProperties_Worker.cs,40,1810,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PawnRenderNodeWorker_GetMaterialPropertyBlock.cs,42,1578,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PawnRenderNodeWorker_PreDraw.cs,39,1349,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PawnRenderNode_EnsureInitialized.cs,62,2014,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PawnRenderTree_ParallelPreDraw.cs,79,2695,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PawnRenderTree_ParallelPreDraw_CorpseCache.cs,104,3103,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_PawnRenderTree_TryGetMatrix.cs,60,2013,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Pawn_Deathresting.cs,36,1054,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Pawn_InvisibilitySpawnSetup.cs,32,856,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Pawn_JobTracker_TryTakeOrderedJobPrioritizedWork.cs,32,973,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_RecipeDef_AllRecipeUsers.cs,133,4290,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_RegionProcessorClosestThingReachable_ProcessThing.cs,113,4466,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Room_ContainedAndAdjacentThings_Cache.cs,62,2108,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_Room_StatsThrottle.cs,118,4177,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_SilhouetteUtility_GetCachedSilhouetteData.cs,52,1392,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_SilhouetteUtility_NotifyGraphicDirty.cs,27,625,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ThingDef_HasAssignableCompFrom.cs,76,2054,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ThingFilter_AllStorableThingDefs.cs,107,3490,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ThingOwnerUtility_GetAllThingsRecursively.cs,68,2034,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ThingOwner_Clear.cs,24,580,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ThingOwner_Remove.cs,24,661,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_ThingOwner_TryAdd.cs,26,714,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_TickList_Tick.cs,36,873,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_TickManager_DoSingleTick.cs,24,453,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_WindManager_WindManagerTick.cs,51,1448,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Verse_WorldPawns_AllPawnsAlive.cs,191,6464,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Waylith_DrawItemFactory_Cache.cs,166,6115,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Waylith_DrawItemFactory_FastPath.cs,236,9163,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Waylith_DrawItemFactory_Profiling.cs,288,11431,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Waylith_Logging_WaylithLogFormatter_Write.cs,207,5839,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Waylith_MapRenderFeature_Profiling.cs,310,11592,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Waylith_MeshDrawSubmission_Bench.cs,53,1797,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Waylith_MeshDrawSubmission_SnapshotSort.cs,140,4742,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Waylith_TransparentDepthOrder_RadixSort.cs,123,4076,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Waylith_TransparentDepthOrder_Timer.cs,118,3524,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\WorldMap\GeologicalLandforms_WorldLayer_Landforms_Regenerate.cs,237,7668,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\WorldMap\ReGrowthCore_ReGrowthMod_DefaultWMBPTextureFallback.cs,64,1652,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\WorldMap\ReGrowthCore_WorldDrawLayer_Beautification_Regenerate.cs,792,22368,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\WorldMap\VFEInsectoids_WorldDrawLayer_Insects_TryAddMeshForTile.cs,151,4526,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\WorldMap\Verse_ContentFinder_TextureGet.cs,152,4211,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\WorldMap\Verse_ModContentPack_ReloadContentInt.cs,38,980,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\WorldMap\Verse_WorldDrawLayerBase_GetSubMesh.cs,177,5711,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Patches\Xml\PatchOperationSettingGate.cs,66,1924,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\PostIniter.cs,35,916,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\AllMeleeVerbGate.cs,24,950,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\GeneTickGate.cs,42,1338,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\HediffCompTickGate.cs,22,725,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\PrepatcherFields.cs,164,6971,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\PrepatcherFreePatches.cs,702,30318,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\PrepatcherMethods.cs,591,20256,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\PrepatcherState.cs,965,40665,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\SpawnedGate.cs,32,1067,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\ThingCompTickGate.cs,22,709,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\VerbTickGate.cs,24,857,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Prepatch\WorldObjectTickGate.cs,22,735,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Settings\OptimizationCategory.cs,15,197,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Settings\OptimizationFlags.cs,17,389,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Settings\OptimizationOption.cs,143,3981,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Settings\SettingDefaults.cs,91,3171,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\Settings\SettingsPanel.cs,885,32896,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\YaOptGlobal.cs,191,5995,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\YaOptMod.cs,211,5951,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
+YetAnotherOptimizer,Source\YaOpt\YaOptSettings.cs,3434,161543,MIT,1.7 nativo,solo lectura; reimplementar,NO,YaOpt,Ver ficha
